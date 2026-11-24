@@ -1,0 +1,93 @@
+body {
+    padding: 0;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+.top {
+    height: 40px;
+    background-color: #4b0911;
+    padding: 10px;
+    margin-bottom: 0;
+}
+
+.main-top {
+    padding: 60px;
+    color: rgb(224, 207, 207);
+    margin-top: 0;
+    text-align: center;
+    background: linear-gradient(to bottom, #4b0911, #ec3750)
+}
+
+.main-top h2 {
+    margin-top: 0;
+    font-size: 35px;
+}
+
+.main-top h1 {
+    font-size: 50px;
+}
+
+.fun-cont {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    overflow: hidden;
+    background-color: #ec3750;
+}
+
+.fun {
+    position: relative;
+    width: 830px;
+    height: 200px;
+    flex-shrink: 0;
+}
+
+.reward {
+    position: absolute;
+    width: 180px;
+    height: auto;
+}
+
+.item1 {
+    top: 90px;
+    left: 0px;
+    transform: rotate(-12deg);
+    z-index: 1;
+}
+
+.item2 {
+    top: 12px;
+    left: 120px;
+    transform: rotate(8deg);
+    z-index: 2;
+}
+
+.item3 {
+    top: 60px;
+    left: 270px;
+    transform: rotate(-4deg);
+    z-index: 1;
+}
+
+.item4 {
+    top: 45px;
+    left: 510px;
+    transform: rotate(15deg);
+    z-index: 4;
+}
+
+
+.item5 {
+    top: 70px;
+    left: 380px;
+    transform: rotate(-8deg);
+    z-index: 5;
+}
+
+.item6 {
+    top: 50px;
+    left: 650px;
+    transform: rotate(3deg);
+    z-index: 6;
+}
