@@ -91,3 +91,42 @@ body {
     transform: rotate(3deg);
     z-index: 6;
 }
+
+.transition {
+    height: 30px;
+    background: linear-gradient(to bottom, #ec3750, black)
+}
+
+.text1 {
+    background-color: black;
+    color: white;
+    padding: 40px 20px 40px 20px;
+}
+
+.FAQ {
+    background: black;
+    color: white;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.faq-item {
+    width: 450px;
+    background-color: #4b0911;
+    border-radius: 8px;
+    margin: 10px;
+    min-height: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+    justify-content: center;
+}
+
+.faq-item p {
+    font-size: 17px;
+    margin-top: 7px;
+    color: #f5dcdc;
+}
