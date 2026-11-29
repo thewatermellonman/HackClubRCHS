@@ -9,6 +9,16 @@ body {
     background-color: #4b0911;
     padding: 10px;
     margin-bottom: 0;
+    display: flex;
+    justify-content: space-between;
+}
+
+.left {
+    width: 200px;
+}
+
+.right {
+    text-align: right;
 }
 
 .main-top {
@@ -33,6 +43,14 @@ body {
     justify-content: center;
     width: 100%;
     overflow: hidden;
+    background-color: #ffffff;
+}
+
+.pic-cont {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    overflow: hidden;
     background-color: #ec3750;
 }
 
@@ -41,6 +59,19 @@ body {
     width: 830px;
     height: 200px;
     flex-shrink: 0;
+    flex-direction: row;
+}
+
+.pics {
+    height: 200px;
+    padding: 10px;
+    background-color: white;
+    flex-shrink: 0;
+    flex-direction: row;
+}
+
+.pics img {
+    height: 180px;
 }
 
 .reward {
